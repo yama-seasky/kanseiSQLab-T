@@ -1,13 +1,9 @@
+## Setup
+
 Modules required:
-> pip install flet
-
-> pip install sounddevice
-
-> pip install soundfile
+### Using pip
+> pip install -r requirements.txt
 
 
-> pip install numpy
-
-> pip install scipy
-
-> pip install pandas
+### Using uv
+> uv sync
